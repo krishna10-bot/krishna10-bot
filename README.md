@@ -2,14 +2,6 @@
 
 BCA Student | Aspiring QA Tester
 
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=krishna10-bot&color=blue)
-[![Followers](https://img.shields.io/github/followers/krishna10-bot?style=social)](https://github.com/krishna10-bot)
-[![Stars](https://img.shields.io/github/stars/krishna10-bot?style=social)](https://github.com/krishna10-bot)
-
----
-
 ## About Me
 
 - BCA student from Pokhara, Nepal.
