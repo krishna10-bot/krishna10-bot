@@ -10,7 +10,7 @@ I'm interested in Software Quality Assurance and Software Testing. I enjoy testi
 
 ---
 
-## Tools 
+## What I work with 
 
 Manual Testing · API Testing · Postman · JavaScript · Playwright · Jira · Git & GitHub · Chrome DevTools
 
