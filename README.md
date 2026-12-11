@@ -14,7 +14,7 @@ BCA Student | Aspiring QA Tester
 ### API Testing
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postman,jira" />
+  <img src="https://skillicons.dev/icons?i=postman" />
 </p>
 
 ### Programming and Automation
@@ -34,7 +34,7 @@ BCA Student | Aspiring QA Tester
 ### ServeIQ Nepal – Software Testing
 
 - Manual and functional testing of restaurant management modules.
-- API testing using Postman (GET, POST, PUT, PATCH, DELETE).
+- API testing using Postman (GET, POST, PATCH, DELETE).
 - Test case creation and execution.
 - Bug reporting, regression testing, and retesting.
 
