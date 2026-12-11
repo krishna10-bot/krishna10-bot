@@ -48,9 +48,9 @@ BCA Student | Aspiring QA Tester
 
 [View Project](https://github.com/krishna10-bot/Login-Testing-Project)
 
-### Developer Portfolio
+### Portfolio
 
-- Built a personal portfolio using React.
+- Built a personal portfolio.
 - Deployed using Vercel.
 
 [Live Portfolio](https://krishnachaulagai.com.np) | [Source Code](https://github.com/krishna10-bot/Portfolio)
