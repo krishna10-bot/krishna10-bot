@@ -5,6 +5,7 @@ BCA Student | Aspiring QA Tester from Pokhara, Nepal
 I'm interested in Software Quality Assurance and Software Testing. I enjoy testing applications, finding bugs, writing test cases, and improving software quality.
 
 **Portfolio:** [krishnachaulagai.com.np](https://krishnachaulagai.com.np)
+
 **Email:** [kchaulagai62@gmail.com](mailto\:kchaulagai62@gmail.com)
 
 ---
