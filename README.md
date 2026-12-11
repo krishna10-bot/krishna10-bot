@@ -1,38 +1,68 @@
 # Hi, I'm Krishna Prasad Chaulagai
 
-BCA Student | Aspiring QA Tester from Pokhara, Nepal
-
-I'm interested in Software Quality Assurance and Software Testing. I enjoy testing applications, finding bugs, writing test cases, and improving software quality.
-
-**Portfolio:** [krishnachaulagai.com.np](https://krishnachaulagai.com.np)
-
-**Email:** [kchaulagai62@gmail.com](mailto\:kchaulagai62@gmail.com)
+BCA Student | Aspiring QA Tester
 
 ---
 
-## What I work with 
+![Profile Views](https://komarev.com/ghpvc/?username=krishna10-bot&color=blue)
+[![Followers](https://img.shields.io/github/followers/krishna10-bot?style=social)](https://github.com/krishna10-bot)
+[![Stars](https://img.shields.io/github/stars/krishna10-bot?style=social)](https://github.com/krishna10-bot)
 
-Manual Testing · API Testing · Postman · JavaScript · Playwright · Jira · Git & GitHub · Chrome DevTools
+---
+
+## About Me
+
+- BCA student from Pokhara, Nepal.
+- Interested in Software Quality Assurance and Software Testing.
+- Experienced in manual testing and REST API testing.
+- Enjoy finding bugs, writing test cases, and improving software quality.
+- Currently learning JavaScript and Playwright for test automation.
+
+## Languages and Tools
+
+### Software Testing
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postman,jira" />
+</p>
+
+### Programming and Automation
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,playwright" />
+</p>
+
+### Development and Other Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,react,vite,tailwind" />
+</p>
 
 ## Projects
 
 ### ServeIQ Nepal – Software Testing
 
-- Performed functional and manual testing of restaurant management modules, including Staff, Customer, Reservation, Order, Menu, Payment, and Subscription Management.
-- Prepared and executed test scenarios and test cases to verify application functionality.
-- Performed REST API testing using Postman, covering GET, POST, PUT, PATCH, and DELETE requests.
-- Tested API authentication, request headers, response status codes, response data, and validation.
-- Identified, documented, and reported bugs with clear steps to reproduce.
-- Performed regression testing and retesting to verify bug fixes.
-- Tested login, registration, OTP verification, profile management, and other application features.
-- Maintained test cases, bug reports, and API testing documentation on GitHub.
+- Manual and functional testing of restaurant management modules.
+- API testing using Postman (GET, POST, PUT, PATCH, DELETE).
+- Test case creation and execution.
+- Bug reporting, regression testing, and retesting.
+
+[View Project](https://github.com/krishna10-bot/QA-Testing)
 
 ### Login Testing Project
 
-- Created manual test cases for login functionality.
-- Identified and documented bugs.
+- Created and executed manual login test cases.
+- Identified and documented application bugs.
 - Performed retesting after bug fixes.
-- Maintained test documentation on GitHub.
+
+[View Project](https://github.com/krishna10-bot/Login-Testing-Project)
+
+### Developer Portfolio
+
+- Built a personal portfolio using React.
+- Deployed using Vercel.
+
+[Live Portfolio](https://krishnachaulagai.com.np) | [Source Code](https://github.com/krishna10-bot/Portfolio)
 
 ## Currently Learning
 
@@ -41,12 +71,8 @@ Manual Testing · API Testing · Postman · JavaScript · Playwright · Jira · 
 - API Testing with Playwright
 - Software Testing Techniques
 
-## Learning Journey
+## Connect with Me
 
-Building my skills in software testing through practical projects, hands-on testing, and continuous learning.
-
-## Connect With Me
-
-- Portfolio: [https://krishnachaulagai.com.np](https://krishnachaulagai.com.np)
-- GitHub: [https://github.com/krishna10-bot](https://github.com/krishna10-bot)
-- Email: [kchaulagai62@gmail.com](mailto\:kchaulagai62@gmail.com)
+- Email: [kchaulagai62@gmail.com](mailto:kchaulagai62@gmail.com)
+- Portfolio: [krishnachaulagai.com.np](https://krishnachaulagai.com.np)
+- GitHub: [krishna10-bot](https://github.com/krishna10-bot)
