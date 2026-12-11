@@ -16,11 +16,10 @@ BCA Student | Aspiring QA Tester
 - Interested in Software Quality Assurance and Software Testing.
 - Experienced in manual testing and REST API testing.
 - Enjoy finding bugs, writing test cases, and improving software quality.
-- Currently learning JavaScript and Playwright for test automation.
 
 ## Languages and Tools
 
-### Software Testing
+### API Testing
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=postman,jira" />
@@ -63,13 +62,6 @@ BCA Student | Aspiring QA Tester
 - Deployed using Vercel.
 
 [Live Portfolio](https://krishnachaulagai.com.np) | [Source Code](https://github.com/krishna10-bot/Portfolio)
-
-## Currently Learning
-
-- JavaScript for QA Automation
-- Playwright Automation Testing
-- API Testing with Playwright
-- Software Testing Techniques
 
 ## Connect with Me
 
